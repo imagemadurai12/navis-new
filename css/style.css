@@ -22,9 +22,10 @@
     --text-secondary: #838384;
     --text-tertiary: #ECF3FF;
     --text-black: #000;
-    --text-blue: #0161FE;
+    --text-blue: navy;
 
-    --bg-primary: #0161FE;
+    /* --bg-primary: #0161FE; */
+    --bg-primary: navy;
     --bg-secondary: rgb(1, 97, 254, 0.1);
     --bg-tertiary: #F6F7F9;
     --bg-black: #232323;
