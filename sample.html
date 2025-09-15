@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Query</title>
+</head>
+
+<!-- Breakpoints
+ Mobile - 320px to 425px
+ Tablet - 768px
+ Small Laptop - 1024px
+
+ Large Laptop - 1440px -->
+
+<!-- mobile - tab
+  320 - 768px  -->
+
+<!-- Tab to small Laptop
+   769px - 1024px -->
+
+<!-- small Laptop - large laptop
+    1025px - 1040px -->
+<style>
+    /* default = 1440px */
+
+
+    /* @media screen and (min-width:320px) and (max-width:425px){
+.container{
+    background-color: rgb(255, 0, 174);
+    width:100%;
+    height: 100vh;
+}
+}
+@media screen and (min-width:426px) and (max-width:768px){
+.container{
+    background-color: rgb(255, 251, 0);
+    width:100%;
+    height: 100vh;
+}
+}
+@media screen and (min-width:769px) and (max-width:1024px){
+.container{
+    background-color: rgb(21, 0, 255);
+    width:100%;
+    height: 100vh;
+}
+} */
+
+    /* @media screen and (max-width:768px){
+    .container{
+    background-color: rgb(255, 0, 0);
+    width:100%;
+    height: 100vh;
+}
+@media screen and (min-width:768px){
+    .container{
+    background-color: rgb(255, 0, 0);
+    width:100%;
+    height: 100vh;
+}
+} */
+
+    .container {
+        background-color: aqua;
+        width: 100%;
+        height: 100vh;
+        display: flex;
+        gap:20px;
+        flex-wrap: wrap;
+    }
+    .child{
+        width:300px;
+        height: 300px;
+        background-color: black;
+    }
+
+
+    @media screen and (min-width:426px) and (max-width:768px){
+        .child{
+            width:30%;
+            height:30%;
+            background-color: black;
+        }
+    }
+
+    @media screen and (min-width:769px) and (max-width:1024px){
+        .child{
+            width:22.5%;
+            height:22.5%;
+            background-color: black;
+        }
+    }
+</style>
+
+
+
+
+<body>
+    <div class="container">
+        <div class="child"></div>
+        <div class="child"></div>
+        <div class="child"></div>
+        <div class="child"></div>
+        <div class="child"></div>
+        <div class="child"></div>
+        <div class="child"></div>
+        <div class="child"></div>
+    </div>
+</body>
+
+</html>

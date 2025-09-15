@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Navigation</title>
+    <!-- Font awsome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Font awsome -->
+    <link rel="stylesheet" href="./res.css">
+    <link rel="stylesheet" href="./css/reshome.css">
+</head>
+
+<body>
+    <nav>
+        <div class="wrapper">
+            <div class="logo-container">
+                <img src="./images/logo.webp" alt="Navis Logo">
+            </div>
+            <!-- menu btn -->
+            <label for="menu-btn" class="menu-icon"><i class="fa-solid fa-bars"></i></label>
+            <input type="checkbox" id="menu-btn">
+            <!-- menu - btn -->
+
+            <ul>
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="./about.html">About</a></li>
+                <li><a href="./service.html">Service</a></li>
+                <li><a href="./contact.html">Contact</a></li>
+            </ul>
+
+            <div class="button-container">
+                <a href="#" class="primary-btn">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Banner -->
+    <header class="banner">
+        <div class="wrapper">
+            <div class="banner-inner-container banner-left-container">
+                <h1>Expert guidance, tailored solution</h1>
+                <p>Easily adapt to changes and scale your operations with our flexible infrastructure, designed to
+                    support your business growth.</p>
+                <div class="button-container">
+                    <a href="#" class="primary-btn">Contact <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#" class="secondary-btn">Contact</a>
+                </div>
+            </div>
+            <div class="banner-inner-container banner-right-container" id="vanta-effects">
+                <!-- <img src="./images/banner-image.webp" alt="Banner People"> -->
+            </div>
+        </div>
+    </header>
+
+    <!-- Footer -->
+    <footer>
+        <div class="wrapper">
+            <div class="footer-link-container">
+                <div class="footer-link-left-container">
+                    <div class="logo-container">
+                        <img src="./images/footer-logo.webp" alt="Navis Logo">
+                    </div>
+                    <form action="" method="post" class="subscription-container">
+                        <label for="">Subscribe to our news later
+                        </label>
+                        <div class="input-field-container">
+                            <input type="email" name="" id="" placeholder="Enter your email" required>
+                            <button type="submit" value="Subscribe">Subscribe
+                        </div>
+                    </form>
+                </div>
+                <div class="footer-link-right-container">
+                    <ul class="links-holder">
+                        <li><a href="#" class="active">Home</a></li>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Service</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                    <ul class="links-holder">
+                        <li><a href="#"><i class="fa-brands fa-facebook-f"></i>Facebook</a></li>
+                        <li><a href="#"><i class="fa-brands fa-linkedin"></i>Linkedin</a></li>
+                        <li><a href="#"><i class="fa-brands fa-x-twitter"></i>Twitter</a></li>
+                        <li><a href="#"><i class="fa-brands fa-instagram"></i>Instagram</a></li>
+                    </ul>
+                    <!-- <ul class="links-holder">
+                        <li><a href="#">LINK</a></li>
+                        <li><a href="#">LINK</a></li>
+                        <li><a href="#">LINK</a></li>
+                        <li><a href="#">LINK</a></li>
+                    </ul> -->
+                </div>
+            </div>
+            <div class="footer-copy-rights-container">
+                <p>© 2025 <a href="https://www.image.edu.in/multimedia-animation-training-institutes-madurai.asp"
+                        target="_blank">Image Creative Education</a>. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta/dist/vanta.globe.min.js"></script>
+
+    <script>
+        VANTA.GLOBE({
+            el: "#vanta-effects",
+            mouseControls: true,
+            touchControls: true,
+            gyroControls: false,
+            minHeight: 200.00,
+            minWidth: 200.00,
+            scale: 1.00,
+            scaleMobile: 1.00,
+            color: 0xffffff,
+            color2: 0x0,
+            size: 0.90,
+            backgroundColor: 0x0161fe
+        })
+    </script>
+
+
+</body>
+
+</html>
